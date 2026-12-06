@@ -8,7 +8,7 @@ Designed for blind and low-vision players, Arcadelux combines keyboard controls,
 
 **Version:** 2.0.1  
 **Developer:** Riad Assoum  
-**Primary platform:** Windows
+**Platforms:** Windows · macOS *(in development — see [#5](https://github.com/riadassoum/Arcadelux/issues/5))*
 
 ## Getting started
 
@@ -23,6 +23,19 @@ Designed for blind and low-vision players, Arcadelux combines keyboard controls,
 The Windows release is ready to run and does not require Python or programming tools.
 
 Stereo headphones are recommended: many games communicate direction, distance and movement through sound. Single-player play works offline; online multiplayer and downloading updates require a network connection.
+
+### macOS *(in development)*
+
+> **Status:** macOS is not yet available as a packaged release. Work is under way to bring Arcadelux to macOS; track progress in [issue #5](https://github.com/riadassoum/Arcadelux/issues/5).
+
+The planned macOS port will:
+
+- Run natively on macOS 13 Ventura and later (Apple Silicon and Intel).
+- Use **VoiceOver** for screen-reader speech without requiring a third-party reader.
+- Output spatial audio through Core Audio, with full stereo headphone support.
+- Ship as a signed, notarised `.app` bundle attached to each release alongside the Windows archive.
+
+To follow progress or contribute to the port, see [issue #5](https://github.com/riadassoum/Arcadelux/issues/5).
 
 ## Explore the arcade
 
