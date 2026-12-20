@@ -1,0 +1,39 @@
+{
+  "name": "Arcadelux",
+  "bundle_id": "com.riadassoum.arcadelux",
+  "version": "2.3.0",
+  "copyright": "Copyright © 2026 Riad Assoum. All rights reserved.",
+
+  "entry": "Arcadelux.py",
+  "package": "arcadelux",
+  "compile_package": true,
+  "nuitka_args": [],
+
+  "data_packages": ["arcadelux", "arcadelux_vendor", "genny"],
+  "collect_all": [],
+  "hidden_imports": [],
+  "excludes": [],
+
+  "resources": [
+    "Languages",
+    "docs",
+    "README.md",
+    "readme.html",
+    "CHANGELOG.txt",
+    "THIRD-PARTY-NOTICES.md",
+    "TRANSLATION.md",
+    "WORKSHOP_SCRIPTS.md",
+    "WORKSHOP_TEXT.md",
+    "cabinet-catalogue.html",
+    "cabinet-catalogue.txt"
+  ],
+
+  "native": {
+    "libbass.dylib": "arcadelux/native",
+    "libbassmidi.dylib": "arcadelux/native",
+    "upnpc-static": "arcadelux/native",
+    "liblouis.dylib": "arcadelux_vendor/liblouis"
+  },
+
+  "icon": null
+}
