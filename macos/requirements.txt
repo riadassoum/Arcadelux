@@ -1,0 +1,12 @@
+# What the app needs at run time on macOS: the compiled dependencies of the
+# Windows 2.3.0 release, at its versions where the release records them
+# (numpy, cffi, prismatoid). Arcadelux's pure-Python vendored packages
+# (arcadelux_vendor) come from the source tree and need nothing here.
+numpy==2.3.5
+scipy==1.18.1
+pygame==2.6.1
+cffi==2.1.1
+prismatoid==0.18.4
+psutil==7.2.2
+# HTTPS certificates for the frozen app (see pyi_rth_arcadelux_macos.py).
+certifi==2026.11.20

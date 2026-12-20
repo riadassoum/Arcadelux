@@ -1,0 +1,1 @@
+Package data beside the compiled module is readable.

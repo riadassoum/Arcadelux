@@ -1,0 +1,23 @@
+{
+  "name": "Arcadelux Platform Check",
+  "bundle_id": "com.riadassoum.arcadelux.platformcheck",
+  "version": "1.0.0",
+  "copyright": "Part of the Arcadelux macOS build kit.",
+
+  "source": ".",
+  "entry": "platformcheck_main.py",
+  "package": "platformcheck",
+  "compile_package": true,
+
+  "data_packages": ["platformcheck"],
+  "collect_all": [],
+  "resources": ["Languages"],
+
+  "native": {
+    "libbass.dylib": "platformcheck/native",
+    "libbassmidi.dylib": "platformcheck/native",
+    "upnpc-static": "platformcheck/native",
+    "liblouis.dylib": "platformcheck/native",
+    "liblouis-tables": "platformcheck/louis-tables"
+  }
+}
